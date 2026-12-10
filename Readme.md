@@ -1,5 +1,7 @@
 # Symbolics XL1200 for MiSTer
 
+# This is now an official MiSTer core. The main repo is relocated to https://github.com/MiSTer-devel/Symbolics-XL1200_MiSTer
+
 **This core was created with AI**
 
 This core is a Symbolics XL1200 Lisp machine. It boots from a SCSI disk
